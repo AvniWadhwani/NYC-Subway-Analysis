@@ -307,5 +307,4 @@ This project was developed with assistance from the following resources:
 ---
 
 ## 12. Team
-- Gaurang Bhandare
 - Avni Wadhwani
